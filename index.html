@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>T-UP • تحميل</title>
+<meta name="theme-color" content="#1a0f3d">
+<meta property="og:title" content="T-UP • ملف جاهز للتحميل">
+<meta property="og:description" content="اضغط وحمل مباشرة — برمجة وتصميم TOOM">
+<meta property="og:image" content="https://androed079-debug.github.io/t-up/tom.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Orbitron:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{--cy:#4fe3ff;--pu:#a23bec;--mg:#d63fd0;--bg1:#120c33;--bg2:#3a1466;--gold:#f5c04a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#120c33;min-height:100%}
+body{min-height:100vh}
+body{font-family:Cairo,system-ui,sans-serif;color:#fff;background:#120c33;overflow-x:hidden}
+/* الشبكة */
+body:before{content:"";position:fixed;inset:0;background-color:transparent;background-image:linear-gradient(rgba(140,110,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(140,110,255,.10) 1px,transparent 1px);background-size:42px 42px;pointer-events:none;z-index:0}
+body:after{content:"";position:fixed;inset:0;background:radial-gradient(circle at 80% 15%,rgba(214,63,208,.35),transparent 45%),radial-gradient(circle at 10% 85%,rgba(79,227,255,.18),transparent 45%);pointer-events:none;z-index:0}
+html:before{content:"";position:fixed;inset:0;background:linear-gradient(135deg,var(--bg1) 0%,#23104d 45%,var(--bg2) 75%,#6a1a86 100%);z-index:-1}
+.wrap{position:relative;z-index:1;max-width:560px;margin:0 auto;padding:22px 16px 40px}
+/* موجة الصوت */
+.wave{position:fixed;left:0;right:0;top:38%;height:120px;display:flex;align-items:center;justify-content:center;gap:5px;opacity:.28;z-index:0;pointer-events:none}
+.wave i{display:block;width:4px;border-radius:3px;background:linear-gradient(var(--cy),var(--pu));animation:w 1.3s ease-in-out infinite}
+@keyframes w{0%,100%{height:12%}50%{height:var(--h)}}
+/* الهيرو */
+.hero{text-align:center;position:relative}
+.eq{position:absolute;top:18px;left:6px;display:flex;gap:4px;align-items:flex-end;height:70px;opacity:.75}
+.eq b{width:9px;background:repeating-linear-gradient(to top,#e06ad8 0 5px,transparent 5px 8px);animation:e 1s ease-in-out infinite;border-radius:2px}
+@keyframes e{0%,100%{height:20%}50%{height:100%}}
+.tom{width:250px;height:250px;border-radius:46px;object-fit:cover;box-shadow:0 0 0 2px rgba(79,227,255,.55),0 0 38px rgba(162,59,236,.75),0 18px 50px rgba(0,0,0,.5);animation:float 4s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.brand{font-family:Orbitron,Cairo,sans-serif;font-weight:900;font-size:64px;letter-spacing:2px;margin-top:14px;line-height:1;direction:ltr;
+ background:linear-gradient(180deg,#fff 0%,#e8f8ff 45%,#c9b5ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 0 2px var(--cy)) drop-shadow(0 0 14px rgba(79,227,255,.7)) drop-shadow(0 5px 0 #6b2bb8)}
+.brand span{display:inline-block;position:relative}
+.brand span:after{content:"";position:absolute;left:50%;top:-30px;transform:translateX(-50%);border:13px solid transparent;border-bottom:20px solid #e8f8ff;filter:drop-shadow(0 0 8px var(--cy))}
+.tag{color:#cdbdf5;margin-top:8px;font-size:15px}
+/* السحابة */
+.cloud{position:absolute;right:4px;top:120px;width:74px;height:74px;animation:float 3s ease-in-out infinite}
+/* الكارت */
+.card{margin-top:22px;background:rgba(24,14,58,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(162,59,236,.55);border-radius:22px;padding:16px;box-shadow:0 0 30px rgba(162,59,236,.25)}
+.file{display:flex;gap:12px;align-items:center;padding:12px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(79,227,255,.18)}
+.file+.file{margin-top:12px}
+.ic{flex:0 0 54px;height:54px;border-radius:14px;display:grid;place-items:center;font-size:28px;background:linear-gradient(135deg,#2a1a5e,#4a1f7a);box-shadow:inset 0 0 0 1px rgba(79,227,255,.35)}
+.meta{flex:1;min-width:0}
+.nm{font-weight:700;font-size:15px;word-break:break-word;direction:auto}
+.sz{color:#a99bd8;font-size:13px;margin-top:2px}
+.ext{display:inline-block;direction:ltr;background:rgba(79,227,255,.15);color:var(--cy);border-radius:6px;padding:0 6px;font-size:12px;font-weight:700;margin-inline-start:6px}
+.dl{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;font-weight:900;font-size:16px;border-radius:14px;padding:12px 16px;white-space:nowrap;
+ background:linear-gradient(90deg,#7b2ff7,#c13be0);box-shadow:0 0 0 1px rgba(255,255,255,.15),0 6px 20px rgba(193,59,224,.45);transition:transform .15s}
+.dl:active{transform:scale(.96)}
+.big{width:100%;margin-top:14px;font-size:19px;padding:16px;background:linear-gradient(90deg,#1fb6e0,#7b2ff7 55%,#d63fd0);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(79,227,255,.55),0 6px 24px rgba(193,59,224,.5)}50%{box-shadow:0 0 0 10px rgba(79,227,255,0),0 6px 24px rgba(193,59,224,.5)}}
+.prev{margin-top:10px;width:100%;border-radius:14px;max-height:380px;object-fit:contain;background:#0b0820}
+audio.prev{height:44px;background:transparent}
+.state{text-align:center;padding:26px 8px;color:#d5c8ff;font-size:16px;line-height:1.9}
+.spin{width:44px;height:44px;border-radius:50%;border:4px solid rgba(255,255,255,.12);border-top-color:var(--cy);margin:0 auto 10px;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.note{color:#9d8fcf;font-size:12.5px;text-align:center;margin-top:10px}
+/* الحقوق والإعلان */
+.ad{margin-top:22px;border-radius:22px;padding:18px 16px;text-align:center;position:relative;overflow:hidden;
+ background:linear-gradient(135deg,rgba(79,227,255,.16),rgba(162,59,236,.30) 50%,rgba(214,63,208,.30));border:1px solid rgba(79,227,255,.45)}
+.ad h3{font-size:19px;font-weight:900}
+.ad p{color:#e2d8ff;font-size:14px;margin:6px 0 12px}
+.ad .dl{background:linear-gradient(90deg,#229ED9,#1b7fd1);font-size:17px}
+.alt{display:inline-block;margin-top:8px;color:#9fe9ff;font-size:12.5px;text-decoration:none;direction:ltr}
+.row{display:flex;gap:10px;margin-top:12px}
+.row .dl{flex:1;font-size:15px;padding:12px 8px}
+.tg2{background:linear-gradient(90deg,#2a2160,#3a2580)!important;box-shadow:0 0 0 1px rgba(79,227,255,.45)!important}
+.snap{background:linear-gradient(90deg,#f7e600,#fffc00)!important;color:#111!important}
+.sig{margin-top:20px;text-align:center;color:#cbbcff;font-size:15px}
+.sig b{font-size:19px;color:#fff;text-shadow:0 0 10px var(--cy);letter-spacing:1px}
+.made{margin-top:6px;text-align:center;color:#7f71b3;font-size:12px}
+.gold{color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="wave" id="wave"></div>
+<div class="wrap">
+  <div class="hero">
+    <div class="eq"><b style="animation-delay:-.2s"></b><b style="animation-delay:-.6s"></b><b style="animation-delay:-.1s"></b><b style="animation-delay:-.8s"></b><b style="animation-delay:-.4s"></b></div>
+    <svg class="cloud" viewBox="0 0 64 64" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fe3ff"/><stop offset="1" stop-color="#d63fd0"/></linearGradient>
+      <filter id="gl"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <g stroke="url(#cg)" filter="url(#gl)"><path d="M20 44h-4a10 10 0 0 1-1-20 14 14 0 0 1 27-4 11 11 0 0 1 6 22h-4"/><path d="M32 52V28M24 36l8-8 8 8"/></g>
+    </svg>
+    <img class="tom" src="tom.jpg" alt="T-UP">
+    <div class="tag">ملف جاهز إلك — اضغط وحمّل مباشرة ⚡</div>
+  </div>
+
+  <div class="card" id="box">
+    <div class="state"><div class="spin"></div>جاري فتح الملف...</div>
+  </div>
+
+  <div class="ad">
+    <h3>📢 قناة <span class="gold">TOOM</span> على تيليجرام</h3>
+    <p>تصاميم متحركة، أغلفة، صور رومات، هدايا مخصصة، وتطبيقات حصرية — اشترك وخليك ويانه 💜</p>
+    <a class="dl" href="tg://resolve?domain=TOOM_0">✈️ اشترك بالقناة TOOM_0</a>
+    <a class="alt" href="https://t.me/TOOM_0">t.me/TOOM_0</a>
+    <div class="row">
+      <a class="dl tg2" href="tg://resolve?domain=TOOM_16">💬 حسابي: TOOM_16</a>
+      <a class="dl snap" href="https://www.snapchat.com/add/toom_0000">👻 سناب: toom_0000</a>
+    </div>
+  </div>
+
+  <div class="sig">برمجة وتصميم<br><b>𝑻 𝑶 𝑶 𝑴   ➛⁰</b></div>
+  <div class="made">مرفوع بتطبيق T-UP</div>
+</div>
+
+<script>
+const OWNER="androed079-debug", REPO="t-up";
+// موجة الصوت بالخلفية
+(function(){const w=document.getElementById('wave');for(let i=0;i<46;i++){const b=document.createElement('i');b.style.setProperty('--h',(20+Math.abs(Math.sin(i*.55))*80)+'%');b.style.animationDelay=(-i*.07)+'s';w.appendChild(b)}})();
+
+const box=document.getElementById('box');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function size(b){if(b<1024)return b+' B';const u=['KB','MB','GB'];let i=-1;do{b/=1024;i++}while(b>=1024&&i<2);return b.toFixed(b<10?1:0)+' '+u[i]}
+const IMG=['png','jpg','jpeg','gif','webp','bmp','svg','ico','heic','heif','avif','tif','tiff'],VID=['mp4','webm','mkv','mov','3gp','avi','m4v','flv','wmv','ts'],
+AUD=['mp3','m4a','aac','wav','ogg','opus','flac','amr','wma','mid','midi'],APK=['apk','apks','xapk','apkm'],ZIP=['zip','rar','7z','tar','gz'],DOC=['pdf','doc','docx','txt','xls','xlsx','ppt','pptx'];
+function kind(n){const e=(n.split('.').pop()||'').toLowerCase();if(IMG.includes(e))return['🖼️','img',e];if(VID.includes(e))return['🎬','vid',e];if(AUD.includes(e))return['🎵','aud',e];if(APK.includes(e))return['📦','apk',e];if(ZIP.includes(e))return['🗜️','zip',e];if(DOC.includes(e))return['📄','doc',e];return['📁','any',e]}
+function state(icon,msg){box.innerHTML='<div class="state"><div style="font-size:46px">'+icon+'</div>'+msg+'</div>'}
+
+const f=new URLSearchParams(location.search).get('f');
+if(!f){state('☁️','هذا موقع <b>T-UP</b> للرفع والتحميل<br>افتح رابط ملف حتى يطلعلك هنا')}
+else if(!/^[a-z0-9]{4,20}$/i.test(f)){state('❓','الرابط غلط')}
+else{
+ fetch('https://api.github.com/repos/'+OWNER+'/'+REPO+'/releases/tags/'+encodeURIComponent(f),{headers:{Accept:'application/vnd.github+json'}})
+ .then(r=>{if(r.status==404)throw 404;if(r.status==403||r.status==429)throw 403;if(!r.ok)throw r.status;return r.json()})
+ .then(rel=>{
+   const a=(rel.assets||[]).filter(x=>x.state==='uploaded');
+   if(!a.length)throw 404;
+   let total=0,h='';
+   a.forEach((x,i)=>{
+     total+=x.size;const full=x.label||x.name,name=full.replace(/\.[^.]{1,6}$/,''),k=kind(x.name),url=x.browser_download_url;
+     let pv='';
+     if(k[1]==='img')pv='<img class="prev" loading="lazy" src="'+esc(url)+'" alt="">';
+     else if(k[1]==='vid')pv='<video class="prev" controls preload="metadata" playsinline src="'+esc(url)+'"></video>';
+     else if(k[1]==='aud')pv='<audio class="prev" controls preload="none" src="'+esc(url)+'"></audio>';
+     h+='<div class="file" style="flex-wrap:wrap"><div class="ic">'+k[0]+'</div><div class="meta"><div class="nm">'+esc(name)+'</div><div class="sz">'+size(x.size)+(k[2]?'<span class="ext">'+esc(k[2].toUpperCase())+'</span>':'')+'</div></div>'
+       +'<a class="dl" href="'+esc(url)+'" download="'+esc(x.name)+'">⬇️ تحميل</a>'+(pv?'<div style="flex-basis:100%">'+pv+'</div>':'')+'</div>';
+   });
+   if(a.length===1){
+     const x=a[0];
+     h=h.replace('<a class="dl"','<a style="display:none" class="dl"')+'<a class="dl big" href="'+esc(x.browser_download_url)+'" download="'+esc(x.name)+'">⬇️ تحميل الآن • '+size(x.size)+'</a>';
+   }else{
+     h='<div class="sz" style="text-align:center;margin-bottom:10px">'+a.length+' ملفات • '+size(total)+'</div>'+h+'<a class="dl big" href="#" id="all">⬇️ تحميل الكل</a>';
+   }
+   h+='<div class="note">الملف ينزل بنفس صيغته الأصلية بدون أي تغيير ✔️</div>';
+   box.innerHTML=h;
+   const all=document.getElementById('all');
+   if(all)all.onclick=e=>{e.preventDefault();a.forEach((x,i)=>setTimeout(()=>{const l=document.createElement('a');l.href=x.browser_download_url;l.download=x.name;document.body.appendChild(l);l.click();l.remove()},i*1200))};
+   document.title='T-UP • '+(a[0].label||a[0].name);
+ })
+ .catch(e=>{
+   if(e===404)state('🗑️','هذا الملف ماموجود أو انحذف');
+   else if(e===403)state('⏳','زحمة هسه، حاول بعد دقيقة');
+   else state('📡','ماكو اتصال، تأكد من الإنترنت وحاول مرة ثانية');
+ });
+}
+</script>
+</body>
+</html>
